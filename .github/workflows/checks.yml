@@ -10,8 +10,10 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Python 3.9 (the oldest supported, and macOS's built-in one) has builds for Ubuntu 24.04, not for newer images.
+    runs-on: ubuntu-24.04
     strategy:
+      fail-fast: false
       matrix:
         python-version: ["3.9", "3.13"]
     steps:
