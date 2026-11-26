@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/tracker.py:*)",
+      "Bash(python3 tools/metrics.py:*)",
+      "Bash(python3 tools/scan.py:*)",
+      "Bash(python3 tools/cv.py:*)",
+      "Bash(pdftotext:*)",
+      "Bash(pdfinfo:*)",
+      "Bash(pdffonts:*)",
+      "Bash(node --version)",
+      "Bash(claude mcp list)",
+      "Bash(codex mcp list)",
+      "Read(~/.claude/skills/**)",
+      "Read(~/.agents/skills/**)",
+      "Edit(/my/**)",
+      "WebSearch",
+      "WebFetch"
+    ]
+  }
+}

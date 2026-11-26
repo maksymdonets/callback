@@ -1,0 +1,87 @@
+# Callback keeps everything about you out of git.
+# Only the project's own files are tracked. Anything else you put in this folder
+# (a CV, a LinkedIn export, notes, another project, an add-on's files) stays on
+# your machine, even if you fork the repository and push it.
+# To track a new top-level file or folder, add a "!" line for it here.
+
+/*
+!/.github/
+!/.claude/
+!/.agents/
+!/.gemini/
+!/dev/
+!/docs/
+!/examples/
+!/my/
+!/playbooks/
+!/reference/
+!/templates/
+!/tests/
+!/tools/
+!/.gitignore
+!/AGENTS.md
+!/CLAUDE.md
+!/GEMINI.md
+!/LICENSE
+!/README.md
+!/pyproject.toml
+
+# Your private folder: only its README is tracked.
+/my/*
+!/my/README.md
+
+# Agent folders: only Callback's own commands and settings are tracked.
+# Your personal settings, other skills and plugins stay local.
+/.claude/*
+!/.claude/settings.json
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/job-*/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/job-*/
+/.gemini/*
+!/.gemini/settings.json
+!/.gemini/commands/
+/.gemini/commands/*
+!/.gemini/commands/job-*.toml
+
+# Documents, exports and images anywhere: CVs, scans, photos, spreadsheets.
+*.pdf
+*.doc
+*.docx
+*.odt
+*.rtf
+*.pages
+*.txt
+*.csv
+*.xls
+*.xlsx
+*.numbers
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.gif
+!/docs/*.png
+
+# Secrets and personal settings anywhere.
+.env
+.env.*
+*.local.*
+
+# Generated files and caches.
+/examples/demo/tracker/
+/examples/demo/cv/*.html
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.backups/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
