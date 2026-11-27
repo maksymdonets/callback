@@ -50,7 +50,7 @@ The agent drives **your own Chrome**, where you are already signed in. It never 
 
 It needs a Claude plan (Pro, Max, Team or Enterprise) and sign-in with `/login`, not an API key. When the agent first opens a site, Chrome asks whether to allow it.
 
-The repository's `.claude/settings.json` pre-approves the safe steps of a review (reading pages, the tools in `tools/`, `pdftotext`, `pdfinfo` and `pdffonts`, read-only checks of installed add-ons, edits inside `my/`), so Claude Code does not stop to ask in the middle of one. Claude Code applies that list only after you have opened the folder once and accepted its trust prompt; in a folder never opened that way it ignores the list. See [privacy-and-safety.md](privacy-and-safety.md).
+The repository's `.claude/settings.json` pre-approves the safe steps of a review (reading pages, the tools in `tools/`, `pdftotext`, `pdfinfo`, `pdffonts` and `pdftohtml -stdout`, read-only checks of installed add-ons, edits inside `my/`), so Claude Code does not stop to ask in the middle of one. Claude Code applies that list only after you have opened the folder once and accepted its trust prompt; in a folder never opened that way it ignores the list. See [privacy-and-safety.md](privacy-and-safety.md).
 
 ### Claude desktop app
 

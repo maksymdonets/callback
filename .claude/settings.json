@@ -8,6 +8,7 @@
       "Bash(pdftotext:*)",
       "Bash(pdfinfo:*)",
       "Bash(pdffonts:*)",
+      "Bash(pdftohtml -xml -i -stdout:*)",
       "Bash(node --version)",
       "Bash(claude mcp list)",
       "Bash(codex mcp list)",

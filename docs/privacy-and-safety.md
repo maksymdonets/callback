@@ -28,7 +28,7 @@ There is no telemetry, no account and no server belonging to this project.
 
 ## What runs without a prompt
 
-For Claude Code, `.claude/settings.json` pre-approves a short list, so a review or a daily run does not stop to ask halfway: web search and reading web pages, the four tools in `tools/`, `pdftotext`, `pdfinfo` and `pdffonts`, read-only checks of which skills and servers are installed (`node --version`, `claude mcp list`, `codex mcp list`, reading `~/.claude/skills/` and `~/.agents/skills/`), and editing files inside `my/`. Everything else, including any other command and any edit outside `my/`, still asks. Edit or delete that file to change the list. Other agents use their own permission settings.
+For Claude Code, `.claude/settings.json` pre-approves a short list, so a review or a daily run does not stop to ask halfway: web search and reading web pages, the four tools in `tools/`, `pdftotext`, `pdfinfo`, `pdffonts` and `pdftohtml -stdout`, read-only checks of which skills and servers are installed (`node --version`, `claude mcp list`, `codex mcp list`, reading `~/.claude/skills/` and `~/.agents/skills/`), and editing files inside `my/`. Everything else, including any other command and any edit outside `my/`, still asks. Edit or delete that file to change the list. Other agents use their own permission settings.
 
 ## What the agent is told never to do
 

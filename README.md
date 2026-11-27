@@ -122,7 +122,7 @@ A sent application cannot be edited, so the agent reads every form before it typ
 
 Everything about you is stored in the `my/` folder on your machine. Git tracks only Callback's own files, so `my/`, anything else you put into the folder (a CV, a LinkedIn export, notes) and your agent's personal settings and add-ons stay out of every commit, even if you fork the repository and push it. The tools make no network calls except `tools/scan.py`, which reads public vacancy feeds and sends nothing about you.
 
-In Claude Code, `.claude/settings.json` lets a few safe actions run without a prompt, so a review does not stop halfway: web search and reading pages, the four tools in `tools/`, `pdftotext`, `pdfinfo` and `pdffonts`, read-only checks of installed add-ons, and edits inside `my/`. Everything else still asks.
+In Claude Code, `.claude/settings.json` lets a few safe actions run without a prompt, so a review does not stop halfway: web search and reading pages, the four tools in `tools/`, `pdftotext`, `pdfinfo`, `pdffonts` and `pdftohtml -stdout`, read-only checks of installed add-ons, and edits inside `my/`. Everything else still asks.
 
 What your AI agent sends to its provider is governed by that provider's terms. See [docs/privacy-and-safety.md](docs/privacy-and-safety.md).
 
