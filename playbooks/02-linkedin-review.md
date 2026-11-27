@@ -12,7 +12,23 @@ With a browser in their session, read the whole profile before you write a word,
 - **Every section on its "Show all" page:** About, Featured, experience, education, licences and certifications, projects, skills, recommendations, languages, recent activity. The skills page shows a count: scroll until you have them all, and search the page for the main tools before you call one missing.
 - **The settings, read only:** the Open to Work preferences (titles, locations, workplace types, start date, who can see it); the public profile (Settings & Privacy, Visibility, Edit your public profile); the CV stored for one-click applications (Job application settings); whether people outside their network can message them; whether profile updates are shared with their network.
 
-Change nothing while you read. If a page fails or a list looks short, reload, scroll or search before you report a gap. Report something as not checked only if you truly could not open it, and say why.
+Open these pages directly rather than through the menus; `<id>` is the end of their profile link. If one is gone, search the settings for its name.
+
+| What | Page |
+|---|---|
+| A section in full | `linkedin.com/in/<id>/details/experience/`, the same with `skills`, `certifications`, `education` and the other sections |
+| Contact info | `linkedin.com/in/<id>/overlay/contact-info/` |
+| Recent activity | `linkedin.com/in/<id>/recent-activity/all/` |
+| Industry | `linkedin.com/in/<id>/edit/intro`, then close it without saving |
+| Open to Work and job preferences | `linkedin.com/jobs/preferences/?viewType=SEEKING_PREFERENCES`; with Open to Work off it opens a setup form: close it and choose Exit, which saves nothing |
+| Public profile and custom URL | `linkedin.com/public-profile/settings` |
+| CV stored for applications | `linkedin.com/jobs/application-settings/` |
+| Messages from outside their network | `linkedin.com/mypreferences/d/settings/who-can-message-me` |
+| Visibility, sharing profile updates | `linkedin.com/mypreferences/d/categories/profile-visibility/` |
+| Account email | `linkedin.com/mypreferences/d/categories/sign-in-and-security/` |
+| Message notifications | `linkedin.com/mypreferences/d/notification-categories/messaging/` |
+
+Change nothing while you read. Read each page as soon as it opens, without a fixed pause first. If the text comes back empty or a list looks short, wait a moment and read again, then reload, scroll or search before you report a gap. A blank "Show all" page often fills after you click one of its filter tabs and then the first one; long lists arrive in parts as you scroll to the end. Check the state of a switch or a radio button on a screenshot: the page text may not show it. Report something as not checked only if you truly could not open it, and say why.
 
 Without a browser, ask them to connect one (`docs/setup.md`, "Giving it a browser"). Only if they cannot, work from the profile's PDF (the Resources or More menu, Save to PDF) and a screenshot of the top, and walk them through the settings in one message.
 
@@ -40,7 +56,7 @@ Not looking: it stays off, in one line. Unknown: give both answers in one line e
 
 ## 5. Deliver
 
-In the shape and tone of `reference/review-style.md`: one line on the role, level and market you took from the profile; the score and what took the points; the photo in two lines; the ten-second test (photo, headline, the first two lines of About); what works; the changes, major first, with the ready text or the exact setting and where to click; the score after them. End with one line naming the sections and settings you read, so they know the review is complete.
+In the shape and tone of `reference/review-style.md`: one line on the role, level and market you took from the profile, and whether you counted them as looking; the score and what took the points; the photo in two lines; the ten-second test (photo, headline, the first two lines of About); what works; the changes, major first, with the ready text or the exact setting and where to click; the score after them. End with one line naming the sections and settings you read, so they know the review is complete.
 
 Save to `my/linkedin/review-YYYY-MM-DD.md` the same, plus the full checklist with results and the weekly routine from section 7. After a standalone review, add one last line: if they are looking for a job, you can run the whole search with them (`job-start`).
 

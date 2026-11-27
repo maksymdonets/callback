@@ -4,8 +4,8 @@
     python3 tools/cv.py my/cv/master.md                 writes my/cv/master.html
     python3 tools/cv.py my/cv/master.md --pdf           also prints a PDF with Chrome, Edge or Chromium
     python3 tools/cv.py my/cv/master.md --paper letter  US Letter instead of A4
-    python3 tools/cv.py my/cv/master.md --accent teal   title line, headings and links in their colour
-    python3 tools/cv.py my/cv/master.md --font Verdana  their font first, standard fonts as fallback
+    python3 tools/cv.py my/cv/master.md --accent maroon title line, headings and links in their colour
+    python3 tools/cv.py my/cv/master.md --font Georgia  their font first, standard fonts as fallback
 
 The layout is deliberately plain: one column, real text, standard headings,
 no tables, icons or skill bars. That is what both a recruiter skimming for
@@ -37,22 +37,22 @@ import sys
 from pathlib import Path
 
 CSS = """
-@page { size: %(paper)s; margin: 14mm 15mm; }
+@page { size: %(paper)s; margin: 16mm 17mm; }
 * { box-sizing: border-box; }
 body {
-  font: 10.5pt/1.42 %(fonts)s;
+  font: 10.5pt/1.5 %(fonts)s;
   color: #111; margin: 0 auto; max-width: 180mm; padding: 12mm 0;
 }
 @media print { body { padding: 0; max-width: none; } }
-h1 { font-size: 21pt; margin: 0 0 2pt; }
-.headline { font-size: 11.5pt; margin: 0 0 4pt; font-weight: 600; }
-.contact { margin: 0 0 1pt; color: #333; }
-h2 { font-size: 11pt; border-bottom: 1px solid #999; padding-bottom: 2pt; margin: 13pt 0 6pt; break-after: avoid; }
-h3 { font-size: 10.5pt; margin: 9pt 0 2pt; break-after: avoid; }
+h1 { font-size: 22pt; margin: 0 0 3pt; }
+.headline { font-size: 12pt; margin: 0 0 6pt; font-weight: 600; }
+.contact { margin: 0 0 2pt; color: #333; }
+h2 { font-size: 11.5pt; border-bottom: 1px solid #999; padding-bottom: 3pt; margin: 20pt 0 8pt; break-after: avoid; }
+h3 { font-size: 10.5pt; margin: 14pt 0 3pt; break-after: avoid; }
 h3 .when { font-weight: 400; white-space: nowrap; color: #333; }
-p { margin: 0 0 4pt; }
-ul { margin: 2pt 0 5pt; padding-left: 14pt; }
-li { margin: 0 0 2pt; break-inside: avoid; }
+p { margin: 0 0 5pt; }
+ul { margin: 3pt 0 6pt; padding-left: 14pt; }
+li { margin: 0 0 3pt; break-inside: avoid; }
 a { color: inherit; text-decoration: none; }
 """
 
@@ -217,9 +217,9 @@ def main() -> None:
     parser.add_argument("--paper", choices=["a4", "letter"], default="a4")
     parser.add_argument("--pdf", action="store_true", help="also print a PDF (needs Chrome, Edge or Chromium)")
     parser.add_argument(
-        "--accent", type=css_color, help='their colour for the title line, headings and links: "#2a7fa0" or a name'
+        "--accent", type=css_color, help='their colour for the title line, headings and links: "#8b2e3c" or a name'
     )
-    parser.add_argument("--font", type=css_font, help="their font, such as Verdana; standard fonts stay as fallback")
+    parser.add_argument("--font", type=css_font, help="their font, such as Georgia; standard fonts stay as fallback")
     args = parser.parse_args()
 
     source = Path(args.source)

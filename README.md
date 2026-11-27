@@ -30,7 +30,7 @@ The agent says in a few lines what it can do and asks which language you want an
 
 | Stage | What you get |
 |---|---|
-| CV review | Checked against a clear standard: one or two pages, every key term at the top, courses by year. A score out of 100 that separates major problems from polish, the ten-second test, what works, the few changes that matter with the text before and after, the score after them, and the corrected CV in your own design, or in a clean one-column layout with your colours if yours confuses application software. No questionnaire, no requests for numbers |
+| CV review | Checked against a clear standard: one or two pages, every key term at the top, courses by year. A score out of 100 that separates major problems from polish, the ten-second test, what works, the few changes that matter with the text before and after, the score after them, and the corrected CV in your own design, or in a clean one-column layout in a few colour variants if yours confuses application software. No questionnaire, no requests for numbers |
 | LinkedIn review | The agent reads your profile and settings in your browser and checks them against the same kind of standard: a score out of 100 that separates major problems from polish, the photo and the ten-second test, what works, what to change with ready text, the score after the changes |
 | Intake | Only if you are looking: short rounds of questions on what the documents cannot show, such as your limits and your pay. Asked once, saved, never asked again |
 | Strategy | Your positioning in one sentence, a reality check against the market with sources, target companies, a weekly plan |

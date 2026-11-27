@@ -383,13 +383,13 @@ class TestCv(unittest.TestCase):
         self.assertIn('<h3>Designer — Northwind <span class="when">| 2022 – present</span></h3>', self.page)
 
     def test_accent_and_font_follow_their_cv(self) -> None:
-        page = cv.convert(self.SOURCE, "A4", accent="#2a7fa0", font="Verdana")
-        self.assertIn("a { color: #2a7fa0; }", page)
-        self.assertIn('font: 10.5pt/1.42 "Verdana", "Helvetica Neue"', page)
-        self.assertNotIn("#2a7fa0", self.page)
+        page = cv.convert(self.SOURCE, "A4", accent="#8b2e3c", font="Georgia")
+        self.assertIn("a { color: #8b2e3c; }", page)
+        self.assertIn('font: 10.5pt/1.5 "Georgia", "Helvetica Neue"', page)
+        self.assertNotIn("#8b2e3c", self.page)
 
     def test_unsafe_style_values_are_refused(self) -> None:
-        for accent, font in (("red; } body { display: none", None), (None, 'Verdana"; } * {')):
+        for accent, font in (("red; } body { display: none", None), (None, 'Georgia"; } * {')):
             with self.assertRaises(ValueError):
                 cv.convert(self.SOURCE, "A4", accent=accent, font=font)
 

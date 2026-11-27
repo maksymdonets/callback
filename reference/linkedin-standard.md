@@ -14,7 +14,7 @@ A profile that recruiters find, understand at a glance and can contact. It mirro
 
 ## The score
 
-As for the CV: start at 100; each major problem takes 15 points, each minor one 2, and the minor ones together at most 10. 90 to 100 means no major problem, 75 to 89 one, 60 to 74 two, below 60 three or more. Not sure it is a problem: it is not. Not sure it is major: it is minor. Mark each item pass, problem or not applicable, with what you saw. Items marked "if looking" do not apply to someone who is not looking.
+As for the CV: start at 100; each major problem takes 15 points, each minor one 2, and the minor ones together at most 10. 90 to 100 means no major problem, 75 to 89 one, 60 to 74 two, below 60 three or more. Not sure it is a problem: it is not. Not sure it is major: it is minor. Mark each item pass, problem or not applicable, with what you saw. Items marked "if looking" count only when they are known to be looking: they said so, `my/profile.md` says so, or Open to Work is on. Recent applications alone do not settle it, since someone who has just accepted an offer has them too. If it is not settled, leave those items out of the score and give each at the end in one line that starts "If you are looking".
 
 ## Major problems
 
@@ -28,7 +28,7 @@ As for the CV: start at 100; each major problem takes 15 points, each minor one 
 8. **An unexplained gap** of more than six months in the last five years. LinkedIn has a "career break" entry for this.
 9. **The profile is not public,** including the public view outside LinkedIn.
 10. **Recent activity hurts them:** arguments, anything they would not say in an interview.
-11. If looking: **Open to Work** is not set on purpose (recruiters only, or everyone with the frame; the trade-off is in `playbooks/02-linkedin-review.md`).
+11. If looking: **Open to Work** is off. Recruiters only is the quiet way to have it on; the trade-off is in `playbooks/02-linkedin-review.md`. If they keep it off on purpose, note that in `my/rules.md` and stop counting it.
 12. If looking: **messages from people outside their network** are off (Settings, Data privacy, Messaging experience).
 13. If looking: **the CV stored for applications** is old (Settings, Data privacy, Job seeking preferences, Job application settings). It goes out with every one-click application.
 

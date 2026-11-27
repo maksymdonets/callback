@@ -29,7 +29,7 @@ Saved searches with email alerts on every A and B platform, using the titles and
 
 ## 6. The scanner
 
-Create `my/search.json` from `templates/search.example.json`: `title_any` and `title_none` for the lanes and the words that rule a title out; `location_any` and `location_none` for where they can work from; `boards` for the target companies whose careers pages run on Greenhouse, Lever, Ashby, SmartRecruiters or Recruitee (the address shows which, and the short name, as in `reference/platforms.md`); `feeds` for remote boards. Run `python3 tools/scan.py` once, check the result with them, and tune the patterns until the list is mostly relevant.
+Create `my/search.json` from `templates/search.example.json`: `title_any` and `title_none` for the lanes and the words that rule a title out; `location_any` and `location_none` for where they can work from; `boards` for the target companies whose careers pages run on Greenhouse, Lever, Ashby, SmartRecruiters or Recruitee (the address shows which, and the short name, as in `reference/platforms.md`); `feeds` for remote boards. Patterns are regular expressions: put `\b` around short words, written `\\bux\\b` in the JSON, or they match inside longer ones (`ux` inside `benelux`). Run `python3 tools/scan.py` once, check the result with them, and tune the patterns until the list is mostly relevant.
 
 ## 7. Recruiters
 

@@ -14,7 +14,7 @@ What a strong CV looks like, how to score one, and the shape this agent writes: 
 8. **Courses**, one per line, newest first: "2025 - Kubernetes course". Learning every year is a signal recruiters notice.
 9. **Languages**, with levels.
 
-It does not need numbers (welcome when they already have one), bullet points (a short paragraph per project reads as well), a photo (unless the market expects one) or layout tricks: one column of real text. Their own design stays: colours, fonts and template are fine as long as software reads the text in order. The PDF title in the file's properties is their name, and the file is `Firstname_Lastname_CV.pdf`.
+It does not need numbers (welcome when they already have one), bullet points (a short paragraph per project reads as well), a photo (unless the market expects one) or layout tricks: one column of real text. Their own design stays: colours, fonts and template are fine as long as software reads the text in order. Two full pages are fine: never shrink text, margins or spacing to fit one. The PDF title in the file's properties is their name, and the file is `Firstname_Lastname_CV.pdf`.
 
 ## The score
 
