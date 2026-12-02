@@ -138,7 +138,7 @@ What your AI agent sends to its provider is governed by that provider's terms. S
 
 A chat app with no access to files can still use the playbooks as uploaded knowledge, with limits. Details and how to connect a browser, mail and calendar: [docs/setup.md](docs/setup.md).
 
-The agent does more when it can do more. With a browser in your logged-in session it reads job boards as you and fills forms. With mail access it finds replies. Without them it prepares everything and you click.
+The agent does more when it can do more. With a browser in your logged-in session it reads job boards as you and fills forms. A browser server that can search the page, such as Playwright MCP 0.0.78 or newer, keeps this cheap: it reads only what it needs instead of the whole page ([setup](docs/setup.md)). With mail access it finds replies. Without them it prepares everything and you click.
 
 ## Tools
 
