@@ -78,7 +78,7 @@ These connect to your Chrome through Chrome DevTools MCP. It needs Chrome 144 or
    ```
 3. Restart the agent. When it connects, Chrome asks for permission: click **Allow**.
 
-[Playwright MCP](https://github.com/microsoft/playwright-mcp) works as well. Connect it to your running Chrome (its browser extension mode) rather than letting it open a fresh browser, which has none of your sign-ins; its README has the current steps.
+[Playwright MCP](https://github.com/microsoft/playwright-mcp) works as well. Connect it to your running Chrome (its browser extension mode) rather than letting it open a fresh browser, which has none of your sign-ins; its README has the current steps. Use version 0.0.78 or newer and keep `@latest` in the command rather than pinning an old one: up to 0.0.68 every page load and click put the whole page into the agent's context, and `browser_find` arrived in 0.0.78. On a large page a full snapshot can cost tens of thousands of tokens and a search a few hundred ([measured here](https://garyparker.dev/blog/playwright-mcp-vs-cli-tokens)).
 
 Either way the agent gets everything in that Chrome profile, so use the profile you job-hunt with. This route was not tested end to end in every agent; if the format has changed in yours, follow its MCP documentation.
 
